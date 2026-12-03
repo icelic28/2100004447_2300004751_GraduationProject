@@ -1,0 +1,47 @@
+{
+  "onur": {
+    "password": "123",
+    "name": "Onur Kartal"
+  },
+  "ahmet": {
+    "password": "123",
+    "name": "Ahmet Emin İçel"
+  },
+  "2100004447": {
+    "password": "2100004447",
+    "name": "Onur Kartal"
+  },
+  "2000005396": {
+    "password": "2000005396",
+    "name": "Yasin Kartal"
+  },
+  "2300004751": {
+    "password": "2300004751",
+    "name": "Emin Icel"
+  },
+  "2000004751": {
+    "password": "2000004751",
+    "name": "Emin Icel"
+  },
+  "qwfnmdksanf": {
+    "password": "qwfnmdksanf",
+    "name": "Adınız Soyadınız"
+  },
+  "safasfasf": {
+    "password": "safasfasf",
+    "name": "Adınız Soyadınız"
+  },
+  "asdasdas": {
+    "password": "asdasdas",
+    "name": "Adınız Soyadınız"
+  },
+  "emin": {
+    "password": "123",
+    "name": "Emin"
+  },
+  "2000002997": {
+    "password": "2000002997",
+    "name": "Ömer Demirbakan",
+    "student_no": "2000002997"
+  }
+}
